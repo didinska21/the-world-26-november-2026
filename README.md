@@ -39,3 +39,18 @@ reported on that Thursday; Wednesday's news, however widely republished
 on Thursday, was left out. Items still to come that day (chess Game 3,
 the Argentina CGT march, the Chile funeral, the New Zealand special-vote
 result) are labelled as due or scheduled, never as already happened.
+
+## Story count by region
+
+North America 2, Latin America 2, Europe 3, East Asia 3, South Asia 2,
+Oceania 10, Middle East 1, Global 1 — 24 stories in total across
+8 regions and 13 fields (Markets, Technology, Politics, Business,
+Energy, Culture, Labour, Weather, Health, Sport, Justice, Diplomacy,
+Trade).
+
+Sources behind the page include Reuters, the Associated Press, Le Monde,
+the Australian Broadcasting Corporation, Radio New Zealand, The Guardian,
+IANS, Chess.com, the Hong Kong Free Press, and the Macy's Thanksgiving
+Day Parade organisers — each story traced to a report dated Thursday
+26 November 2026, with the full source list kept alongside the build.
+
